@@ -1,0 +1,9 @@
+.env
+venv/
+__pycache__/
+.pytest_cache/
+vector_store/
+uploads/
+*.db
+*.pyc
+.env
